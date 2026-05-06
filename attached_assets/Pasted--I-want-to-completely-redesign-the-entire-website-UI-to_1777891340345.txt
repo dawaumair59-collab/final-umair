@@ -1,0 +1,59 @@
+> I want to completely redesign the entire website UI to match **Myntra's layout exactly**. Keep all the existing functionality, backend, and database connections intact — only change the frontend design and layout.
+>
+> **Myntra-style layout requirements:**
+>
+> **Header/Navbar:**
+> - Top navigation bar with logo on left
+> - Category links in center (Men, Women, Kids, Ponchos, Accessories)
+> - Search bar in center (wide, with icon)
+> - Icons on right: Wishlist (heart), Profile, Bag with item count
+> - Sticky navbar on scroll
+>
+> **Home Page:**
+> - Full-width hero banner with sliding carousel
+> - Category tiles row below banner (Men, Women, Kids, Ponchos)
+> - "Best Sellers" horizontal scroll product section
+> - Sale/Offer banner strip
+> - "New Arrivals" product grid section
+> - Brand story section
+> - Trust badges row (Free Delivery, Easy Returns, Secure Payment, COD Available)
+>
+> **Product Listing Page (Men/Women/Kids etc):**
+> - Left sidebar filters: Size, Price Range, Color, Rating
+> - Right side product grid (3 columns desktop, 2 columns mobile)
+> - Each product card: image, brand name, product name, price, discount %, ratings
+> - Sort by dropdown on top right (Popular, New, Price Low-High, Price High-Low)
+> - Hover on product card shows quick "Wishlist" heart button
+>
+> **Product Detail Page:**
+> - Left side: image gallery with thumbnail strip (like Myntra)
+> - Right side: product name, rating, price with strike-through MRP, discount %
+> - Size selector buttons
+> - "Add to Cart" and "Buy Now" buttons (large, full width)
+> - Size guide link
+> - Product description accordion
+> - Reviews section below
+>
+> **Cart Page:**
+> - Left side: cart items list with image, name, size, quantity, price
+> - Right side: price summary box with promo code input field
+> - "Place Order" button at bottom
+>
+> **Footer:**
+> - 4 column layout
+> - Column 1: About Prince Rainwear
+> - Column 2: Quick Links
+> - Column 3: Customer Support
+> - Column 4: Connect with us (WhatsApp, Instagram, Facebook)
+> - Bottom bar: Copyright + Payment icons
+>
+> **Design System:**
+> - Colors: Primary `#A8D8EA`, Navy `#1A2A4A`, CTA `#1565C0`
+> - Fonts: Playfair Display for headings, DM Sans for body
+> - Clean white background like Myntra
+> - Mobile responsive on all pages
+> - Smooth hover animations on product cards
+>
+> Please update ALL customer-facing pages with this Myntra-style layout now.
+
+---

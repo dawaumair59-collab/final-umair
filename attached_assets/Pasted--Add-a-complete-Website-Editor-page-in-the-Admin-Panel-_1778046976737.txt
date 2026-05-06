@@ -1,0 +1,104 @@
+---
+
+> Add a complete **"Website Editor"** page in the Admin Panel. This page should allow the admin to edit every single section of the customer-facing Home page without touching any code.
+>
+> **Page Location:** Admin Panel → Sidebar → "Website Editor"
+>
+> ---
+>
+> **SECTION 1 — Hero Banner / Slider:**
+> - Show all current hero banner slides in a list
+> - Each slide should have:
+>   - Upload new image button
+>   - Edit heading text field
+>   - Edit subheading text field
+>   - Edit button text field
+>   - Edit button link field
+>   - Delete slide button
+> - "Add New Slide" button
+> - Drag and drop to reorder slides
+> - Changes save to MongoDB and reflect on Home page immediately
+>
+> **SECTION 2 — Category Tiles:**
+> - Change category image
+> - Edit category label text
+> - Edit category link
+>
+> **SECTION 3 — Our Story / Brand Story:**
+> - Rich text editor
+> - Admin can edit full brand story text
+> - Save updates live on Home page
+>
+> **SECTION 4 — Trust Badges:**
+> - Edit each badge text (Free Delivery, Easy Returns etc)
+> - Edit badge icon or image
+>
+> **SECTION 5 — Testimonials:**
+> - Add new testimonial (name, review, rating)
+> - Edit existing testimonials
+> - Delete testimonials
+> - Show/hide individual testimonials
+>
+> **SECTION 6 — Announcement Bar:**
+> - Edit announcement text
+> - Toggle show/hide
+> - Change background color
+>
+> **SECTION 7 — Best Sellers:**
+> - Edit section heading
+> - Select which products show here
+> - Set how many products to display
+> - Show/hide section
+>
+> **SECTION 8 — New Arrivals:**
+> - Edit section heading
+> - Select which products show
+> - Show/hide section
+>
+> **SECTION 9 — Sale / Offer Banner:**
+> - Edit offer text
+> - Upload offer banner image
+> - Edit banner link
+> - Show/hide banner
+>
+> **SECTION 10 — Footer:**
+> - Edit About Prince Rainwear text
+> - Edit Quick Links
+> - Edit Customer Support links
+> - Edit social media links (WhatsApp, Instagram, Facebook)
+> - Edit copyright text
+>
+> **SECTION 11 — SEO Settings:**
+> - Edit Meta Title
+> - Edit Meta Description
+> - Edit OG Image
+>
+> **SECTION 12 — Full Page Layout Control:**
+> - Show/hide any section with toggle switch
+> - Drag and drop to reorder sections
+> - Each section has Save button
+> - "Save All" button at top
+>
+> **SECTION 13 — Color & Font Control:**
+> - Change Primary color
+> - Change CTA button color
+> - Toggle Light/Dark navbar
+>
+> **Live Preview:**
+> - Split screen — left editor, right live preview
+> - Mobile preview toggle
+> - "Publish Changes" button
+> - "Discard Changes" button
+>
+> **Rules:**
+> - All changes save to MongoDB instantly
+> - Every change reflects LIVE on customer Home page
+> - No code editing required
+> - "Preview Home Page" button opens live site in new tab
+> - Only admin role can access
+> - Store all settings in MongoDB `homepageSettings` collection
+> - No hardcoded content on Home page — everything dynamic from MongoDB
+>
+> Do not break any existing functionality.
+
+---

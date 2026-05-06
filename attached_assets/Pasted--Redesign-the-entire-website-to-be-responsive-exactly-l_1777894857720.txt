@@ -1,0 +1,150 @@
+---
+
+> Redesign the entire website to be responsive exactly like **Myntra** on both mobile and laptop. Match Myntra's exact UX patterns and interactions.
+>
+> ---
+>
+> **MOBILE — Exactly like Myntra App/Mobile Site:**
+>
+> **Bottom Navigation Bar (like Myntra):**
+> - Fixed bottom bar with 5 icons:
+>   - 🏠 Home
+>   - 🔍 Search  
+>   - 📦 Orders
+>   - ❤️ Wishlist
+>   - 👤 Profile
+> - Active icon highlighted in Royal Blue
+> - No hamburger menu — everything via bottom nav
+>
+> **Mobile Header:**
+> - Logo on left
+> - Search bar full width in center (tappable, expands)
+> - Cart bag icon with item count badge on right
+>
+> **Mobile Home Page (like Myntra):**
+> - Stories/category circles row at top (scrollable horizontally) — Men, Women, Kids, Ponchos
+> - Full width swipeable hero banner
+> - "Brands/Categories" horizontal scroll tiles
+> - "Top Picks For You" product grid (2 columns)
+> - "Trending Now" horizontal scroll product row
+> - Sale banner strip (full width)
+> - "New Arrivals" 2 column product grid
+>
+> **Mobile Product Listing (like Myntra):**
+> - Top bar: result count + Filter button + Sort button
+> - Filter opens as full screen bottom sheet drawer
+> - Sort opens as bottom sheet with options
+> - Product grid strictly 2 columns
+> - Each card: image (tall, portrait ratio), brand, name, price, MRP strikethrough, discount %
+> - Infinite scroll (load more on scroll down)
+> - Wishlist heart on top right of each product image
+>
+> **Mobile Product Detail (like Myntra):**
+> - Full width image carousel (swipe left/right)
+> - Dot indicators below image
+> - Sticky "Add to Cart" + "Buy Now" buttons at bottom always
+> - Size selector as horizontal pill buttons
+> - "Size Chart" link opens bottom sheet popup
+> - Collapsible accordion sections: Description, Material, Shipping Info
+> - Reviews with star rating summary
+> - "Similar Products" horizontal scroll at bottom
+>
+> **Mobile Cart (like Myntra):**
+> - Each item: image left, details right
+> - Quantity selector (minus, number, plus)
+> - Remove + Wishlist options per item
+> - Promo code field with Apply button
+> - Price breakdown card at bottom
+> - Big "Place Order" button fixed at bottom
+>
+> **Mobile Checkout (like Myntra):**
+> - Step indicator at top (Address → Payment → Confirmation)
+> - Address form single column
+> - Saved addresses list (if logged in)
+> - Payment options: Razorpay (Cards/UPI/NetBanking) + COD
+> - Order summary collapsible at top
+>
+> ---
+>
+> **LAPTOP/DESKTOP — Exactly like Myntra Website:**
+>
+> **Desktop Header (like Myntra):**
+> - Top bar: Logo left → Category nav center → Search bar → Wishlist → Profile → Bag
+> - Category nav: Men | Women | Kids | Ponchos | Accessories
+> - Hover on category opens **mega dropdown menu** with subcategories
+> - Search bar with autocomplete dropdown showing product suggestions
+> - Sticky header on scroll (shrinks slightly)
+>
+> **Desktop Home Page (like Myntra):**
+> - Full width hero banner carousel with arrow controls
+> - 5-6 category tiles in one row
+> - "Best Sellers" section — 4 product cards in row with "View All" link
+> - Wide promotional banner (full width image)
+> - "New Arrivals" — 4 product cards in row
+> - Brand story section with image + text side by side
+> - Trust badges row: Free Delivery | Easy Returns | Secure Payment | COD
+> - Testimonials section
+> - Full width footer — 4 columns
+>
+> **Desktop Product Listing (like Myntra):**
+> - Left sidebar filters (always visible, sticky):
+>   - Categories checklist
+>   - Price range slider
+>   - Size checkboxes
+>   - Color swatches
+>   - Rating filter
+>   - Clear All Filters button
+> - Right side: Sort dropdown top right + product count
+> - Product grid — 3 columns (like Myntra)
+> - Each card: tall portrait image, hover shows second image, heart icon top right
+> - Brand name bold, product name below, price + MRP + discount %
+> - Star rating + review count
+>
+> **Desktop Product Detail (like Myntra):**
+> - Left: tall image gallery — main image + thumbnail strip below
+> - Click thumbnail → main image changes
+> - Zoom on hover (magnifier effect)
+> - Right side sticky panel:
+>   - Brand + Product name
+>   - Rating badge
+>   - Price (large) + MRP strikethrough + discount %
+>   - Size selector pills
+>   - Size Chart link → modal popup
+>   - "Add to Wishlist" + "Add to Cart" + "Buy Now" buttons
+>   - Delivery check (enter pincode)
+>   - Return policy info
+> - Below fold: Description | Reviews | Similar Products
+>
+> **Desktop Cart (like Myntra):**
+> - Left side (60%): cart items list
+> - Right side (40%): sticky price summary
+>   - Items total, discount, delivery charge, total
+>   - Promo code input + Apply
+>   - "Place Order" button
+>
+> **Desktop Admin Panel (like Myntra Seller Panel):**
+> - Fixed left sidebar with icons + labels
+> - Top header with admin name + logout
+> - Dashboard: 4 stat cards (Orders Today, Revenue, Products, Customers)
+> - Clean data tables with search + filter + export
+> - All charts and graphs responsive
+>
+> ---
+>
+> **Shared UX Details (Mobile + Desktop):**
+> - Page transition animations (smooth like Myntra)
+> - Product image lazy loading
+> - Skeleton loading cards while data loads
+> - Toast notifications for: Added to Cart, Added to Wishlist, Order Placed
+> - Empty state screens: empty cart, empty wishlist, no results found
+> - Back to top button on long pages
+> - WhatsApp floating button (mobile bottom left, desktop bottom right)
+>
+> **Breakpoints:**
+> - Mobile: up to 767px
+> - Tablet: 768px to 1023px
+> - Desktop: 1024px and above
+>
+> Do not change any backend, database, or business logic. Only update the frontend UI/UX to match Myntra exactly.
+
+---
